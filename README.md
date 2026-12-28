@@ -439,12 +439,12 @@ If BFCL evaluation fails with model name mismatches:
 The results of the evaluation will be logged to the specified W&B project.
 
 ## When you want to edit runs or add additional evaluation metrics
-Refer to the in-repo docs above or open an issue/PR. The previously referenced `blend_run_configs` guide is not used in this repository.
+Refer to the in-repo docs above or open an issue. The previously referenced `blend_run_configs` guide is not used in this repository.
 
 
 
 ## Contributing
-Contributions to this repository is welcom. Please submit your suggestions via pull requests. Please note that we may not accept all pull requests.
+Please submit your suggestions through [GitHub Issues](https://github.com/wandb/llm-leaderboard/issues). Only repository collaborators can open pull requests.
 
 ## License
 This repository is available for commercial use. However, please adhere to the respective rights and licenses of each evaluation dataset used.
